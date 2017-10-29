@@ -1,1 +1,6 @@
-Bookmark-Frontend
+1. [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf)
+2. [Building An Angular 5 Project with Bootstrap 4 and Firebase](https://medium.com/codingthesmartway-com-blog/building-an-angular-5-project-with-bootstrap-4-and-firebase-4504ff7717c1)
+3. [Angular Material – Part 3: Navigation (Menus, Sidenavs and Toolbars)](https://codingthesmartway.com/)
+4. [JavaScript는 잘못이 없다. 정말로.](https://medium.com/@pitzcarraldo/javascript%EB%8A%94-%EC%9E%98%EB%AA%BB%EC%9D%B4-%EC%97%86%EB%8B%A4-%EC%A0%95%EB%A7%90%EB%A1%9C-fb9b8e033b10)
+5. [Quick Angular 2 Hosting with the Angular CLI and GitHub Pages](https://developer.telerik.com/featured/quick-angular-2-hosting-angular-cli-github-pages/)
+6. [스키머(schemr) 행복한 프론트엔드 개발자](https://medium.com/@schemr)
